@@ -1,0 +1,6 @@
+{"id": "t1", "currency": "USD", "user_id": "demo-user", "occurred_at": "2026-01-01T00:00:00Z", "postings": [{"account": "wallet", "side": "debit", "cents": 2500}, {"account": "settlement", "side": "credit", "cents": 2500}]}
+{"id": "t2", "currency": "USD", "user_id": "demo-user", "occurred_at": "2026-01-01T00:00:15Z", "postings": [{"account": "wallet", "side": "debit", "cents": 120000}, {"account": "settlement", "side": "credit", "cents": 120000}]}
+{"id": "t3", "currency": "USD", "user_id": "demo-user", "occurred_at": "2026-01-01T00:00:30Z", "postings": [{"account": "wallet", "side": "debit", "cents": 5000}, {"account": "settlement", "side": "credit", "cents": 5000}]}
+{"id": "t1", "currency": "USD", "user_id": "demo-user", "occurred_at": "2026-01-01T00:00:00Z", "postings": [{"account": "wallet", "side": "debit", "cents": 2500}, {"account": "settlement", "side": "credit", "cents": 2500}]}
+{"id": "t1", "currency": "USD", "user_id": "demo-user", "occurred_at": "2026-01-01T00:00:00Z", "postings": [{"account": "wallet", "side": "debit", "cents": 2600}, {"account": "settlement", "side": "credit", "cents": 2600}]}
+{"id": "t4", "currency": "USD", "user_id": "demo-user", "occurred_at": "2026-01-01T00:00:40Z", "postings": [{"account": "wallet", "side": "debit", "cents": 100}, {"account": "settlement", "side": "credit", "cents": 99}]}
