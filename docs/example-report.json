@@ -1,0 +1,58 @@
+{
+  "ingestion": {
+    "accepted": 3,
+    "duplicate": 1,
+    "conflict": 1,
+    "rejected": 1
+  },
+  "rejected": [
+    {
+      "line": 5,
+      "reason": "transaction ID conflict"
+    },
+    {
+      "line": 6,
+      "reason": "invalid transaction"
+    }
+  ],
+  "control_totals": {
+    "credit": 127500,
+    "debit": 127500
+  },
+  "reconciliation": [
+    {
+      "transaction_id": "t1",
+      "ledger_cents": 2500,
+      "statement_cents": 2500,
+      "status": "matched"
+    },
+    {
+      "transaction_id": "t2",
+      "ledger_cents": 120000,
+      "statement_cents": 119000,
+      "status": "amount_mismatch"
+    },
+    {
+      "transaction_id": "t3",
+      "ledger_cents": 5000,
+      "statement_cents": null,
+      "status": "missing_statement"
+    },
+    {
+      "transaction_id": "t9",
+      "ledger_cents": null,
+      "statement_cents": 300,
+      "status": "unexpected_statement"
+    }
+  ],
+  "review_flags": [
+    {
+      "transaction_id": "t2",
+      "rule": "large_amount"
+    },
+    {
+      "transaction_id": "t3",
+      "rule": "rapid_activity"
+    }
+  ]
+}
